@@ -32,8 +32,8 @@ streamlit run main.py
 The application can be deployed using Streamlit Cloud for public access.
 
 **Use Cases**
-Identify healthcare gaps in regions
-Assist NGOs and policymakers
+Identify healthcare gaps in regions,
+Assist NGOs and policymakers,
 Improve healthcare resource allocation
 
 **Example Queries**
